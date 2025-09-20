@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>__TITLE__ - Unduh Sekarang</title>
+    <link rel="stylesheet" href="/style.css" />
+    <style>
+        .download-container { text-align: center; padding: 40px 15px; }
+        .download-container h1 { font-size: 2.2em; margin-bottom: 10px; }
+        .download-container p { color: #555; margin-bottom: 30px; }
+        .download-flow { border-top: 1px solid #eee; padding-top: 30px; }
+        .download-flow h3 { margin-top: 0; }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <h1 class="brand"><a href="/" style="color:white; text-decoration:none;">Direct-Download</a></h1>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="download-container" data-id="__ID__">
+            <h1>__TITLE__</h1>
+            <p>File siap untuk diunduh. Ikuti langkah-langkah di bawah ini.</p>
+            
+            <div class="download-flow">
+                <div id="initial-step">
+                    <h3>Langkah 1: Klik Tombol di Bawah</h3>
+                    <div id="initial-links-list">
+                        </div>
+                </div>
+                <div id="final-step" class="hidden">
+                    <h3>Langkah 2: Dapatkan Link Download Anda</h3>
+                    <div id="final-download-area">
+                        </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="/app.js"></script>
+</body>
+</html>

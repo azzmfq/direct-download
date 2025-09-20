@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="utf-8" />
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+    <div class="container admin-container">
+        <h1>Admin Panel</h1>
+        <input id="adminKey" placeholder="X-ADMIN-KEY" />
+        <button id="saveKey">Verifikasi</button>
+        <div id="auth-feedback"></div>
+
+        <div id="managementSections" class="hidden">
+            <hr />
+            <h2>Manajemen Link Download</h2>
+            <form id="downloadForm">
+                <input name="title" placeholder="Judul file" required />
+                <input name="url" placeholder="URL download" required />
+                <button type="submit">Tambah</button>
+            </form>
+            <div id="downloadList"></div>
+
+            <hr />
+            <h2>Pengaturan Iklan Tombol Download</h2>
+            <form id="tombolIklanForm1">
+                <input name="kategori" type="hidden" value="tombol1" />
+                <input name="url" placeholder="URL Iklan untuk Tombol #1" required/>
+                <button type="submit">Simpan Tombol #1</button>
+            </form>
+            <form id="tombolIklanForm2">
+                <input name="kategori" type="hidden" value="tombol2" />
+                <input name="url" placeholder="URL Iklan untuk Tombol #2" required/>
+                <button type="submit">Simpan Tombol #2</button>
+            </form>
+            <div id="tombolList"></div>
+
+            <hr />
+            <h2>Manajemen Inventaris Iklan</h2>
+            <form id="iklanForm">
+                <input name="nama_iklan" placeholder="Nama Iklan (misal: Sidebar Kanan)" required />
+                <select name="kategori" required>
+                    <option value="" disabled selected>Pilih Kategori...</option>
+                    <option value="google_adsense">Google AdSense</option>
+                    <option value="platform_iklan">Platform Iklan Lain</option>
+                    <option value="affiliate">Affiliate</option>
+                </select>
+                <select name="tipe_iklan" required>
+                    <option value="" disabled selected>Pilih Tipe...</option>
+                    <option value="script">Script (AdSense, dll)</option>
+                    <option value="gambar">Gambar + Link</option>
+                </select>
+                <input name="ukuran" placeholder="Ukuran (misal: 300x250, responsif)" />
+                <textarea name="konten_iklan" placeholder="Tempel kode script ATAU URL gambar di sini" required></textarea>
+                <input name="url_tujuan" placeholder="URL Tujuan (jika tipe gambar)" class="hidden"/>
+                <button type="submit">Tambah Iklan</button>
+            </form>
+            <div id="iklanList"></div>
+        </div>
+    </div>
+    <script src="/admin.js"></script>
+</body>
+</html>

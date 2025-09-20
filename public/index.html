@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Direct-Download</title>
+    <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <h1 class="brand">Direct-Download</h1>
+            <nav>
+                <input id="newsQuery" placeholder="Cari berita (contoh: teknologi, ekonomi)" />
+                <button id="searchNews">Cari Berita</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container grid">
+        <aside class="left">
+            <h2>Klik Disini</h2>
+            <!-- Wadah untuk tombol awal -->
+            <div id="initial-links-list"></div>
+            <hr />
+            <h3>Tambahan</h3>
+            <p>Jika Anda pemilik situs, tambahkan link lewat menu Admin.</p>
+        </aside>
+
+        <section class="center">
+            <div class="hero">
+                <h2>Berita Terkini (Google News)</h2>
+                <div id="ads-placeholder">[Area Iklan]</div>
+            </div>
+            <div id="newsFeed"></div>
+        </section>
+
+        <aside class="right">
+            <h3>Download Disini</h3>
+            <!-- Wadah untuk tombol final dengan timer -->
+            <div id="final-download-area">
+                <!-- <p style="color:grey;">Silakan pilih link dari sidebar kiri.</p> -->
+            </div>
+            <hr />
+            <h3>Rekomendasi Monetisasi</h3>
+            <div id="sidebar-ad-container"></div>
+            <hr />
+            <h3>Contoh Affiliate</h3>
+            <div id="affiliate-ad-container" class="affiliate"></div>
+        </aside>
+    </main>
+
+    <footer class="site-header">
+        <div class="container" style="text-align:center;">© 2025 Direct-Download</div>
+    </footer>
+
+    <script src="/app.js"></script>
+</body>
+</html>
